@@ -620,9 +620,9 @@ func _on_detector_zone_body_entered(body: Node2D) -> void:
 		nav.target_position=body.global_position
 		change_state(State.RUN)
 
-#-----------------------------
+#-------------------------------------------
 #check for the life below 80% before healing
-#-----------------------------
+#-------------------------------------------
 func get_health_percentage()->float:
 	return float(life)/float(max_life)
 	
